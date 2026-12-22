@@ -4,7 +4,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <UserObject label="" mermaidData="{&#xa;  &quot;data&quot;: &quot;flowchart TD\n    A([Начало]) --&gt; B[/Ввод n/]\n    B --&gt; C[sum = 0&lt;br/&gt;i = 1]\n    C --&gt; D{i &lt;= n ?}\n    D -- Да --&gt; E[/Ввод d, vibor/]\n    E --&gt; F{vibor == &#39;да&#39; ?}\n    F -- Да --&gt; G[sum = sum + d]\n    G --&gt; H[i = i + 1]\n    F -- Нет --&gt; H\n    H --&gt; D\n    D -- Нет --&gt; I[/Вывод sum/]\n    I --&gt; J([Конец])\n&quot;,&#xa;  &quot;config&quot;: null,&#xa;  &quot;version&quot;: &quot;12&quot;&#xa;}" id="LAh24EhbNDdpMhRtApJM-34">
+        <UserObject label="" data="{&#xa;  &quot;data&quot;: &quot;flowchart TD\n    A([Начало]) --&gt; B[/Ввод n/]\n    B --&gt; C[sum = 0&lt;br/&gt;i = 1]\n    C --&gt; D{i &lt;= n ?}\n    D -- Да --&gt; E[/Ввод d, vibor/]\n    E --&gt; F{vibor == &#39;да&#39; ?}\n    F -- Да --&gt; G[sum = sum + d]\n    G --&gt; H[i = i + 1]\n    F -- Нет --&gt; H\n    H --&gt; D\n    D -- Нет --&gt; I[/Вывод sum/]\n    I --&gt; J([Конец])\n&quot;,&#xa;  &quot;config&quot;: null,&#xa;  &quot;version&quot;: &quot;12&quot;&#xa;}" id="LAh24EhbNDdpMhRtApJM-34">
           <mxCell connectable="0" parent="1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
             <mxGeometry as="geometry" />
           </mxCell>
@@ -312,7 +312,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <UserObject label="" mermaidData="{&#xa;  &quot;data&quot;: &quot;flowchart TD\n    A[Руководитель студии] --- B[Руководитель учебного направления]\n    A --- C[Руководитель производства]\n    B --- D[Методист]\n    B --- E[Автор курса]\n    C --- F[Видеооператор]\n    C --- G[Монтажёр]&quot;,&#xa;  &quot;config&quot;: null,&#xa;  &quot;version&quot;: &quot;12&quot;&#xa;}" id="0vncYWIbj759TocieW6t-55">
+        <UserObject label="" data="{&#xa;  &quot;data&quot;: &quot;flowchart TD\n    A[Руководитель студии] --- B[Руководитель учебного направления]\n    A --- C[Руководитель производства]\n    B --- D[Методист]\n    B --- E[Автор курса]\n    C --- F[Видеооператор]\n    C --- G[Монтажёр]&quot;,&#xa;  &quot;config&quot;: null,&#xa;  &quot;version&quot;: &quot;12&quot;&#xa;}" id="0vncYWIbj759TocieW6t-55">
           <mxCell connectable="0" parent="1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
             <mxGeometry as="geometry" />
           </mxCell>
@@ -420,7 +420,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <UserObject label="" mermaidData="{&#xa;  &quot;data&quot;: &quot;mindmap\n  root((Из каких материалов может состоять учебный модуль))\n    Видеоматериалы\n      Видеолекция с преподавателем\n      Скринкаст с разбором практики\n    Текстовые материалы\n      Конспект лекции и глоссарий\n      Методические указания\n    Практические задания\n      Тест для самопроверки\n      Кейс или лабораторная работа\n    Дополнительные ресурсы\n      Презентация к уроку\n      Список литературы и полезных ссылок&quot;,&#xa;  &quot;config&quot;: null,&#xa;  &quot;version&quot;: &quot;12&quot;&#xa;}" id="dAzRcf2L8k1uKRIE0hfb-1">
+        <UserObject label="" data="{&#xa;  &quot;data&quot;: &quot;mindmap\n  root((Из каких материалов может состоять учебный модуль))\n    Видеоматериалы\n      Видеолекция с преподавателем\n      Скринкаст с разбором практики\n    Текстовые материалы\n      Конспект лекции и глоссарий\n      Методические указания\n    Практические задания\n      Тест для самопроверки\n      Кейс или лабораторная работа\n    Дополнительные ресурсы\n      Презентация к уроку\n      Список литературы и полезных ссылок&quot;,&#xa;  &quot;config&quot;: null,&#xa;  &quot;version&quot;: &quot;12&quot;&#xa;}" id="dAzRcf2L8k1uKRIE0hfb-1">
           <mxCell connectable="0" parent="1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
             <mxGeometry as="geometry" />
           </mxCell>
@@ -558,7 +558,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <UserObject label="" mermaidData="{&#xa;  &quot;data&quot;: &quot;flowchart TD\n    NB[Ноутбук методиста] -.- RTR[Маршрутизатор]\n    RTR --- SW[Коммутатор]\n    SW --- PC1[Компьютер записи]\n    SW --- PC2[Станция монтажа]\n    SW --- SRV[Сервер учебных видео]&quot;,&#xa;  &quot;config&quot;: null,&#xa;  &quot;version&quot;: &quot;12&quot;&#xa;}" id="vNETJUT7OOz2YSr3fxEQ-1">
+        <UserObject label="" data="{&#xa;  &quot;data&quot;: &quot;flowchart TD\n    NB[Ноутбук методиста] -.- RTR[Маршрутизатор]\n    RTR --- SW[Коммутатор]\n    SW --- PC1[Компьютер записи]\n    SW --- PC2[Станция монтажа]\n    SW --- SRV[Сервер учебных видео]&quot;,&#xa;  &quot;config&quot;: null,&#xa;  &quot;version&quot;: &quot;12&quot;&#xa;}" id="vNETJUT7OOz2YSr3fxEQ-1">
           <mxCell connectable="0" parent="1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
             <mxGeometry as="geometry" />
           </mxCell>
